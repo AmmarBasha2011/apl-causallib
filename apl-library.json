@@ -1,0 +1,20 @@
+{
+  "name": "causallib",
+  "package": "causallib",
+  "version": "1.0.0",
+  "title": "مكتبة causallib — مكتبة causallib للغة APL للغة APL",
+  "description": "مكتبة causallib للغة APL. كلمات عربية للغة APL تلف حزمة causallib.",
+  "entry": "causallib_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "causallib"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "causallib"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-causallib"
+}
